@@ -410,10 +410,6 @@ footer {
     gap: 10px;
   }
   
-  header h1 {
-    font-size: 20px;
-  }
-  
   .card {
     background: var(--glass-bg);
     padding: 32px 28px;
@@ -460,8 +456,8 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Focus styles for better accessibility */
-*:focus {
+/* Focus styles for better keyboard accessibility */
+*:focus-visible {
   outline: 2px solid var(--primary-color);
   outline-offset: 2px;
 }
