@@ -235,3 +235,33 @@ header h1 {
     display: flex;
   }
 }
+
+/* Search input polish (#61) */
+.search-input,
+.mobile-search-input {
+  box-sizing: border-box;
+  min-height: 40px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, width 0.25s ease;
+}
+
+.search-input:hover,
+.mobile-search-input:hover {
+  border-color: var(--primary-color);
+}
+
+.search-input:focus-visible,
+.mobile-search-input:focus-visible {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.mobile-search-input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+@media (max-width: 680px) {
+  .mobile-search-input {
+    font-size: 1rem; /* Prevents auto-zoom on focus on mobile browsers */
+  }
+}
